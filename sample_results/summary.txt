@@ -1,0 +1,5 @@
+Parameters: N=36, PCI_MAX=504, TAC_MAX=8
+Final cost: 5.625
+PCI collisions: 0
+TAC overlaps (neighbor same TAC): 5
+TAC variance: 1.250
